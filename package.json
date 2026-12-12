@@ -1,0 +1,1 @@
+{"name":"val-queue-api","private":true,"version":"0.1.0","type":"module","engines":{"node":">=24 <25"},"scripts":{"start":"node server.js"}}
